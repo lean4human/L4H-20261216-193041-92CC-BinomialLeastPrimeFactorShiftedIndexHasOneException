@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-193041-92CC-BinomialLeastPrimeFactorShiftedIndexHasOneException",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b6b047ddc1897cc656990c7a246db71bc1580251feeb6300a3febdac49b86a51",
+      "source": {
+        "revision": "20f5e93fd2aa9ae50e11de6e387b53d99069f3ce",
+        "path": "README.md",
+        "sha256": "98cabf82a8b81ffa23b17c779ce1c6461fa04451fcfe4e09b4ffc145709e5dfe",
+        "authors": [
+          "Paul Erdős",
+          "C. B. Lacampagne",
+          "J. L. Selfridge"
+        ],
+        "locator": "Section 2, printed page 522 (PDF page 16), opening paragraph, the sentence beginning “If we changed our conjecture”, with the exceptional pair listed first on page 521.",
+        "prior_credit": "The conjecture is due to Paul Erdős, C. B. Lacampagne, and J. L. Selfridge."
+      },
+      "reading": {
+        "en": {
+          "statement": "The conjecture asserts that $p\\!\\left(\\binom{N}{k}\\right)\\le \\max(N/k,k+3)$ for every admissible pair $(N,k)$ except $(62,6)$. At $(62,6)$ the inequality fails.",
+          "title": "The index-plus-three bound for the least prime factor of a binomial coefficient with one exception",
+          "value": "This tests whether shifting the lower index by three leaves only the first exceptional pair from the original conjecture."
+        },
+        "zh": {
+          "statement": "猜想断言，对符合假设的每一组 $(N,k)$，都有 $p\\!\\left(\\binom{N}{k}\\right)\\le \\max(N/k,k+3)$，且不等式恰在 $(62,6)$ 处失效。",
+          "title": "二项式系数最小素因子的下标加三上界与唯一例外",
+          "value": "该命题核验将下标加三后，原猜想例外清单的首项是否就是唯一例外。"
+        }
+      }
+    }
+  }
 }
